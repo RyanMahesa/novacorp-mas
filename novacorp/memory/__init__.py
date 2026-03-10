@@ -1,0 +1,1 @@
+"""NovaCorp Memory Package"""

@@ -1,0 +1,43 @@
+# =============================================================================
+# NovaCorp MAS Simulation — .gitignore
+# =============================================================================
+
+# ── SECURITY: Never commit these ─────────────────────────────────────────────
+.env
+*.env
+
+# ── Python virtual environment ────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+.Python
+
+# ── Agent persistent memory (local session data — not for sharing) ────────────
+novacorp/memory_store/
+
+# ── Distribution / packaging ──────────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ── IDE & OS artefacts ────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs & temp files ─────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
